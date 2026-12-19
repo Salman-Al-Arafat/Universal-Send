@@ -36,6 +36,19 @@ page. Then open the downloaded file on your Android phone to install.
 Updates install directly over the previous version — your settings,
 favorites and history are kept.
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/01-receive-liquid-glass.jpg" width="30%" alt="Receive — Liquid Glass">
+  <img src="screenshots/02-send.jpg" width="30%" alt="Send">
+  <img src="screenshots/03-settings.jpg" width="30%" alt="Settings">
+</p>
+<p align="center">
+  <img src="screenshots/04-receive-light.jpg" width="30%" alt="Receive — Light">
+  <img src="screenshots/05-receive-material.jpg" width="30%" alt="Receive — Material">
+  <img src="screenshots/06-send-receive-by-link.jpg" width="30%" alt="Send/Receive by link">
+</p>
+
 ## ✨ Features
 
 ### 📡 LocalSend compatible
